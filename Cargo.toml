@@ -1,0 +1,19 @@
+[package]
+name = "agent-leash"
+version = "1.0.0"
+edition = "2024"
+description = "Agent Leash — on-chain budget, whitelist and kill switch for autonomous AI agents on Concordium"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+concordium-std = "11.0"
+
+[dev-dependencies]
+concordium-smart-contract-testing = "5.0"
+
+[profile.release]
+codegen-units = 1
+opt-level = "s"
